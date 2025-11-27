@@ -7,17 +7,27 @@ export const Header = () => {
     const location = useLocation();
     const navigate = useNavigate();
     const isNewsDetailPage = location.pathname.startsWith("/news/");
+    const isRecruitPage = location.pathname === "/recruit";
+    const isOtherPage = isNewsDetailPage || isRecruitPage;
 
     const toggleMenu = () => setIsOpen(!isOpen);
 
     const handleNavClick = (
         e: React.MouseEvent<HTMLAnchorElement>,
-        href: string
+        href: string,
+        isExternal?: boolean
     ) => {
         e.preventDefault();
+        
+        if (isExternal) {
+            navigate(href);
+            setIsOpen(false);
+            return;
+        }
+
         const sectionId = href.replace("#", "");
 
-        if (isNewsDetailPage) {
+        if (isOtherPage) {
             navigate("/");
             setTimeout(() => {
                 const element = document.getElementById(sectionId);
@@ -50,7 +60,7 @@ export const Header = () => {
 
     const handleLogoClick = (e: React.MouseEvent<HTMLDivElement>) => {
         e.preventDefault();
-        if (isNewsDetailPage) {
+        if (isOtherPage) {
             navigate("/");
             setTimeout(() => {
                 window.scrollTo({ top: 0, behavior: "smooth" });
@@ -60,12 +70,13 @@ export const Header = () => {
         }
     };
 
-    const navItems = [
+    const navItems: Array<{ label: string; href: string; isExternal?: boolean }> = [
         { label: "お知らせ", href: "#news" },
         { label: "私たちについて", href: "#about" },
         { label: "支援・体制", href: "#support" },
         { label: "代表挨拶", href: "#message" },
         { label: "アクセス", href: "#access" },
+        { label: "採用情報", href: "/recruit", isExternal: true },
     ];
 
     return (
@@ -98,7 +109,7 @@ export const Header = () => {
                             <a
                                 key={item.label}
                                 href={item.href}
-                                onClick={(e) => handleNavClick(e, item.href)}
+                                onClick={(e) => handleNavClick(e, item.href, item.isExternal)}
                                 className="text-sm font-medium text-gray-600 hover:text-primary transition-colors cursor-pointer"
                             >
                                 {item.label}
@@ -126,7 +137,7 @@ export const Header = () => {
                             <a
                                 key={item.label}
                                 href={item.href}
-                                onClick={(e) => handleNavClick(e, item.href)}
+                                onClick={(e) => handleNavClick(e, item.href, item.isExternal)}
                                 className="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-primary hover:bg-gray-50 cursor-pointer"
                             >
                                 {item.label}
