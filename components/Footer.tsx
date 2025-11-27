@@ -24,9 +24,15 @@ export const Footer = () => {
                             <p className="text-gray-400 text-xs mb-1">
                                 営業日 平日9:00-18:00
                             </p>
-                            <p className="text-gray-400 text-xs">
+                            <p className="text-gray-400 text-xs mb-2">
                                 （土日・祝祭日は定休）
                             </p>
+                            <a
+                                href="mailto:yoshiyuki.yoshikawa@mirainosato.co.jp"
+                                className="text-gray-400 text-xs hover:text-white transition-colors"
+                            >
+                                yoshiyuki.yoshikawa@mirainosato.co.jp
+                            </a>
                         </div>
                     </div>
                     <div className="flex flex-wrap gap-6 text-sm text-gray-300">

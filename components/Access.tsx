@@ -1,5 +1,5 @@
 import React from "react";
-import { MapPin, Phone, Clock } from "lucide-react";
+import { MapPin, Phone, Clock, Mail } from "lucide-react";
 
 export const Access = () => {
     return (
@@ -16,7 +16,7 @@ export const Access = () => {
 
                 <div className="flex flex-col md:flex-row bg-white shadow-sm rounded-xl overflow-hidden">
                     {/* Info */}
-                    <div className="w-full md:w-1/3 p-8 md:p-12 bg-white">
+                    <div className="w-full md:w-2/5 p-8 md:p-12 bg-white">
                         <h3 className="text-xl font-serif font-bold text-gray-800 mb-6">
                             株式会社 未来の郷
                         </h3>
@@ -65,11 +65,29 @@ export const Access = () => {
                                     </p>
                                 </div>
                             </div>
+
+                            <div className="flex items-start gap-4">
+                                <Mail className="w-5 h-5 text-accent mt-1 flex-shrink-0" />
+                                <div>
+                                    <p className="text-sm text-gray-500 mb-1">
+                                        メールアドレス
+                                    </p>
+                                    <a
+                                        href="mailto:yoshiyuki.yoshikawa@mirainosato.co.jp"
+                                        className="text-gray-700 text-sm font-medium hover:text-accent transition-colors"
+                                    >
+                                        yoshiyuki.yoshikawa@mirainosato.co.jp
+                                    </a>
+                                    <p className="text-xs text-gray-400 mt-1">
+                                        お問い合わせはこちらから
+                                    </p>
+                                </div>
+                            </div>
                         </div>
                     </div>
 
                     {/* Map */}
-                    <div className="w-full md:w-2/3 h-64 md:h-auto min-h-[400px] bg-gray-200">
+                    <div className="w-full md:w-3/5 h-64 md:h-auto min-h-[400px] bg-gray-200">
                         <iframe
                             src="https://www.google.com/maps?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E8%B1%8A%E5%B3%B6%E5%8C%BA%E4%B8%8A%E6%B1%A0%E8%A2%8B1-26-6-204&output=embed"
                             width="100%"
