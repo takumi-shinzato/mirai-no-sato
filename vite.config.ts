@@ -12,7 +12,9 @@ export default defineConfig(({ mode }) => {
       plugins: [react()],
       define: {
         'process.env.API_KEY': JSON.stringify(env.GEMINI_API_KEY),
-        'process.env.GEMINI_API_KEY': JSON.stringify(env.GEMINI_API_KEY)
+        'process.env.GEMINI_API_KEY': JSON.stringify(env.GEMINI_API_KEY),
+        'import.meta.env.VITE_MICROCMS_SERVICE_ID': JSON.stringify(env.MICROCMS_SERVICE_ID),
+        'import.meta.env.VITE_MICROCMS_API_KEY': JSON.stringify(env.MICROCMS_API_KEY)
       },
       envPrefix: 'VITE_',
       resolve: {
