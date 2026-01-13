@@ -11,7 +11,6 @@ export const SupportSection = () => {
     const accordionItems = [
         {
             title: "知的障がいを持つ方への向き合い方",
-            subtitle: "――　知的障がい　――",
             color: "border-l-4 border-primary",
             content: (
                 <>
@@ -156,13 +155,12 @@ export const SupportSection = () => {
         },
         {
             title: "発達障がいを持つ方との向き合い方",
-            subtitle: "――　自閉症スペクトラム症　――",
             color: "border-l-4 border-accent",
             content: (
                 <>
                     <div className="text-gray-700 leading-relaxed space-y-6 mb-8">
                         <p>
-                            現代の職場では、ある程度の総合力が求められ、苦労されている方が多いと思います。しかし自閉症の方の中には、ある1つの分野においてとてつもない興味や集中力で取り組める方が多くいます。例えばスティーブ・ジョブズ、アパレベト・アイシュシュタイン、トーマス・エジソンなどは同疾患であると言われております。これらの例は少し極端ですが性質的にはエンジニア、プログラマーなど専門的な知識が求められる職業に向いています。私たちは、一緒に生活する中で見えてくる興味や得意を、本人と共有することで社会とのつながりを増やせるような支援をしていきます。
+                            自閉症というと他人と関わり合いを無くすといったイメージを持ちますがそれは少し違っていて、自分の興味に偏りがあり臨機応変な対人関係が苦手というイメージでしょうか。そのため好きなことを話させればずっと話しているような方が多いです。現代の職場では、ある程度の総合力が求められ、苦労されている方が多いと思います。しかし自閉症の方の中には、ある1つの分野においてとてつもない興味や集中力で取り組める方が多くいます。例えばスティーブ・ジョブズ、アルベルト・アイシュシュタイン、トーマス・エジソンなどは同疾患であると言われております。これらの例は少し極端ですが性質的にはエンジニア、プログラマーなど専門的な知識が求められる職業に向いています。私たちは、一緒に生活する中で見えてくる興味や得意を、本人と共有することで社会とのつながりを増やせるような支援をしていきます。同じ疾患で就職に苦労したものの今社会で活躍している人の事例を出すこと、実際会うこともとても励みになると言います。そしていずれはこれから同じ苦労で悩む方たちの道標になっていただきたいと思っています。
                         </p>
                     </div>
 
@@ -176,26 +174,10 @@ export const SupportSection = () => {
                         <ul className="space-y-6 text-gray-700">
                             <li>
                                 <h4 className="font-semibold text-gray-800 mb-2">
-                                    ・刺激が少なりリラックスできる環境づくり
-                                </h4>
-                                <p className="leading-relaxed">
-                                    音や光に少して敏感な方が多ぐそれを取り除いた環境づくりを目指します。
-                                </p>
-                            </li>
-                            <li>
-                                <h4 className="font-semibold text-gray-800 mb-2">
-                                    ・過ごしやすいきれいな部屋作りサポート
-                                </h4>
-                                <p className="leading-relaxed">
-                                    部屋をきれいにするという習慣を付けられるような支援をしていきます。
-                                </p>
-                            </li>
-                            <li>
-                                <h4 className="font-semibold text-gray-800 mb-2">
                                     ・バランスの良い食事
                                 </h4>
                                 <p className="leading-relaxed">
-                                    好みなどのヒアリングを通して、栄養面の偏りがないバランスの取れた献立を一緒に作っていきます。
+                                    食事にもこだわりがある方が多いですが、どうしても栄養面で偏りが出てきてしまうので、好みなどのヒアリングを通して、栄養面の偏りがないバランスの取れた献立を一緒に作っていきます。
                                 </p>
                             </li>
                             <li>
@@ -203,15 +185,7 @@ export const SupportSection = () => {
                                     ・会話をしやすい話し方
                                 </h4>
                                 <p className="leading-relaxed">
-                                    行動を読むことお苦手で間接的な表現が伝わらないことがあります。
-                                </p>
-                            </li>
-                            <li>
-                                <h4 className="font-semibold text-gray-800 mb-2">
-                                    ・見てわかるコミュニケーション
-                                </h4>
-                                <p className="leading-relaxed">
-                                    聴覚でのコミュニケーションが苦手な方に対して、視覚を頼りに情報を届けられる工夫を行います。
+                                    行間を読むことが苦手で間接的な表現が伝わらないことがあります。
                                 </p>
                             </li>
                         </ul>
@@ -221,14 +195,21 @@ export const SupportSection = () => {
         },
         {
             title: "精神障がいを持つ方との向き合い方",
-            subtitle: "――　統合失調症　――",
             color: "border-l-4 border-gray-400",
             content: (
                 <>
-                    <div className="text-gray-700 leading-relaxed space-y-6 mb-8">
-                        <p>
-                            日本人の100人に一人の割合でかかると言われており、決して珍しいものではありません。性格や人格などはほとんど関係なく、脳のホルモンのバランスが崩れてしまうことによるものです。問題としては再発が多く長期化することがよくあるということです。そこで私たちは、病気と向き合いながら暮らしていくための支援をしていきます。
-                        </p>
+                    <div className="mt-8">
+                        <h3 className="text-xl md:text-2xl font-serif text-gray-800 mb-6 border-b border-gray-200 pb-2">
+                            統合失調症
+                        </h3>
+                        <div className="text-gray-700 leading-relaxed space-y-4">
+                            <p>
+                                日本人の100人に一人の割合でかかると言われており、決して珍しいものではありません。性格や人格などはほとんど関係なく、脳のホルモンのバランスが崩れてしまうことによるものです。
+                                問題としては再発が多く長期化することがよくあるということです。そこで私たちは、病気と向き合いながら暮らしていくための支援をしていきます。
+                                治療としては薬物療法が主となり、良い薬が多く出てきておりますが、副作用として、糖尿病になりやすい、体重が増えやすいなどが挙げられます。
+                                訪問看護を利用し、血糖や体重の推移を見ること、それを予防するための普段の食生活の指導などができればと考えております。
+                            </p>
+                        </div>
                     </div>
 
                     <div className="mt-10">
@@ -237,13 +218,13 @@ export const SupportSection = () => {
                         </h3>
                         <div className="text-gray-700 leading-relaxed space-y-4">
                             <p>
-                                うつ病は一般的なイメージは心が弱い人がなる疾患ではないでしょうか。
+                                うつ病は一般的なイメージは心が弱い人がなる疾患ではないでしょうか。しかし現在ではそれは全て否定されており、セロトニンという脳内のホルモンやその他ホルモンを出す力、受け取る力が強いか否かで発症するリスクが全く違うと言われています。自分を責めるようなことをしてはいけません。
                             </p>
                             <p>
-                                しかしこの考え方は間違いで、ホルモンバランスの崩れから発症します。
+                                うつ病の治療は抗うつ薬はありますがやはり一番は休養です。とにかくゆっくり休むのが何よりも効果があります。症状が出ている時期に何時間寝て休んでも誰も文句は言いません。ゆっくり休めてかつ癒されるような環境を提供します。
                             </p>
                             <p>
-                                そのため、病気を治すために一番大切なことは休養です。私たちは運動や日光浴を通して、ゆっくり休め癒される環境を提供します。
+                                しっかり休んでから、運動（週150分の有酸素運動で薬物療法と同程度かそれ以上の効果があると言われている）、散歩、日光浴、整理整頓などセロトニンを出すと言われているものの中で利用者様ができそうなことを指導してあげられればと考えています。
                             </p>
                         </div>
                     </div>
@@ -255,21 +236,11 @@ export const SupportSection = () => {
                         <ul className="space-y-6 text-gray-700">
                             <li>
                                 <h4 className="font-semibold text-gray-800 mb-2">
-                                    ・自宅での生活が難しくなった方への相談窓口
-                                </h4>
-                                <p className="leading-relaxed">
-                                    入院治療を終えたが、退院後に再発してしまった方が相談に来られる環境を整えます。
-                                </p>
-                            </li>
-                            <li>
-                                <h4 className="font-semibold text-gray-800 mb-2">
                                     ・訪問看護の利用
                                 </h4>
                                 <p className="leading-relaxed">
                                     訪問看護を活用し、健康状態のチェックをしていきます。
-                                </p>
-                                <p className="leading-relaxed mt-2">
-                                    代表の吉川も8月に一度日目を通し、適宜健康の相談をさせていただきます。
+                                    代表の吉川も目を通していきサポートいたします。
                                 </p>
                             </li>
                             <li>
@@ -278,9 +249,7 @@ export const SupportSection = () => {
                                 </h4>
                                 <p className="leading-relaxed">
                                     すべてのスタッフが一人一人の日々の暮らしを共有し、異変を感じたらすぐに対応します。
-                                </p>
-                                <p className="leading-relaxed mt-2">
-                                    24時間の緊急連絡が出来るよう、また代表の吉川にも連絡が行き届く体制を整えます。
+                                    24時間の緊急連絡が出来るような体制を整備いたします。
                                 </p>
                             </li>
                         </ul>
@@ -325,12 +294,9 @@ export const SupportSection = () => {
                                 className="w-full px-6 md:px-8 py-6 md:py-8 flex items-center justify-between text-left hover:bg-gray-50 transition-colors"
                             >
                                 <div className="flex-1">
-                                    <h2 className="text-xl md:text-2xl font-serif text-gray-800 mb-2">
+                                    <h2 className="text-xl md:text-2xl font-serif text-gray-800">
                                         {item.title}
                                     </h2>
-                                    <p className="text-sm md:text-base text-gray-600 font-serif">
-                                        {item.subtitle}
-                                    </p>
                                 </div>
                                 <ChevronDown
                                     className={`ml-4 flex-shrink-0 text-gray-400 transition-transform duration-300 ${
