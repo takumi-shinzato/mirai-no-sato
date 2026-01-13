@@ -2,7 +2,7 @@ import React from "react";
 
 export const Message = () => {
     return (
-        <section id="message" className="py-20 md:py-32 px-4 bg-[#fcfcfb]">
+        <section id="message" className="py-20 md:py-32 px-8 bg-white">
             <div className="max-w-6xl mx-auto flex flex-col-reverse md:flex-row items-center gap-12 md:gap-24">
                 <div className="w-full md:w-1/2 relative">
                     <div className="relative aspect-[3/4] md:aspect-square w-full max-w-md mx-auto overflow-hidden rounded-lg shadow-xl">

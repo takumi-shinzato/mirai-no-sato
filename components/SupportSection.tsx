@@ -291,7 +291,7 @@ export const SupportSection = () => {
     ];
 
     return (
-        <section id="support" className="bg-beige py-20 px-4">
+        <section id="support" className="bg-[#fcfcfb] py-20 px-4">
             <div className="max-w-6xl mx-auto">
                 <div className="text-center mb-16">
                     <h2 className="text-2xl md:text-3xl font-serif text-gray-800 tracking-wider mb-2">

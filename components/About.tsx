@@ -2,7 +2,10 @@ import React from "react";
 
 export const About = () => {
     return (
-        <section id="about" className="bg-white w-full relative pt-10 md:pt-0">
+        <section
+            id="about"
+            className="bg-[#fcfcfb] w-full relative pt-0 md:pt-0"
+        >
             <div className="flex flex-col md:flex-row h-auto md:h-[700px]">
                 {/* Left Content */}
                 <div className="w-full md:w-1/2 px-16 md:px-24 py-12 md:py-20 flex flex-col justify-center items-center">

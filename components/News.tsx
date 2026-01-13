@@ -38,7 +38,7 @@ export const News = () => {
     };
 
     return (
-        <section id="news" className="bg-[#fcfcfb] py-20 px-4">
+        <section id="news" className="bg-white py-20 px-4">
             <div className="max-w-3xl mx-auto">
                 <div className="text-center mb-12">
                     <h2 className="text-2xl font-serif text-gray-800 tracking-wider mb-2">

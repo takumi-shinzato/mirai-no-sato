@@ -3,7 +3,7 @@ import { MapPin, Phone, Clock, Mail } from "lucide-react";
 
 export const Access = () => {
     return (
-        <section id="access" className="py-20 bg-beige px-4">
+        <section id="access" className="py-20 bg-white px-4">
             <div className="max-w-6xl mx-auto">
                 <div className="text-center mb-16">
                     <h2 className="text-2xl font-serif text-gray-800 tracking-wider mb-2">

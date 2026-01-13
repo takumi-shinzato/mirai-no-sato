@@ -8,7 +8,7 @@ export const ServiceIcons = () => {
     ];
 
     return (
-        <div className="relative z-30 -mt-16 md:-mt-24 mb-20 pointer-events-none">
+        <div className="relative z-30 -mt-16 md:-mt-24 mb-10 md:mb-20 pointer-events-none">
             <div className="max-w-4xl mx-auto px-2 pointer-events-auto">
                 <div className="flex flex-nowrap justify-center gap-3 md:gap-16">
                     {offices.map((office, index) => (

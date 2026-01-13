@@ -3,13 +3,13 @@ import { ArrowRight } from "lucide-react";
 
 export const BlogSection = () => {
     return (
-        <section id="blog" className="py-20 md:py-32 bg-[#faf9f6]">
+        <section id="blog" className="py-20 md:py-32 bg-[#fcfcfb]">
             <div className="max-w-4xl mx-auto px-4 text-center">
                 <div className="mb-10">
-                    <h2 className="text-2xl md:text-3xl font-bold text-gray-700 tracking-[0.15em] mb-2 font-sans">
+                    <h2 className="text-2xl font-serif text-gray-800 tracking-wider mb-2">
                         日々のこと
                     </h2>
-                    <span className="text-sm font-bold text-gray-500 tracking-wider">
+                    <span className="text-xs text-gray-400 uppercase tracking-widest">
                         Blog
                     </span>
                 </div>
