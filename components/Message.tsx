@@ -3,21 +3,8 @@ import React from "react";
 export const Message = () => {
     return (
         <section id="message" className="py-20 md:py-32 px-8 bg-white">
-            <div className="max-w-6xl mx-auto flex flex-col-reverse md:flex-row items-center gap-12 md:gap-24">
-                <div className="w-full md:w-1/2 relative">
-                    <div className="relative aspect-[3/4] md:aspect-square w-full max-w-md mx-auto overflow-hidden rounded-lg shadow-xl">
-                        <img
-                            src="/images/message.jpg"
-                            alt="Representative"
-                            className="w-full h-full object-cover"
-                        />
-                    </div>
-                    {/* Decorative element */}
-                    <div className="absolute -bottom-6 -right-6 w-32 h-32 bg-beige -z-10 rounded-full opacity-50 hidden md:block"></div>
-                    <div className="absolute -top-6 -left-6 w-20 h-20 bg-accent/20 -z-10 rounded-full hidden md:block"></div>
-                </div>
-
-                <div className="w-full md:w-1/2">
+            <div className="max-w-4xl mx-auto">
+                <div className="w-full">
                     <span className="text-accent font-medium tracking-widest text-sm mb-4 block">
                         MESSAGE
                     </span>
