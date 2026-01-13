@@ -7,6 +7,7 @@ import { About } from "./components/About";
 import { Message } from "./components/Message";
 import { SupportSection } from "./components/SupportSection";
 import { News } from "./components/News";
+import { BlogSection } from "./components/BlogSection";
 import { Access } from "./components/Access";
 import { Footer } from "./components/Footer";
 import { NewsDetail } from "./components/NewsDetail";
@@ -18,10 +19,11 @@ function Home() {
             <main>
                 <Hero />
                 <ServiceIcons />
-                <News />
                 <About />
-                <SupportSection />
                 <Message />
+                <SupportSection />
+                <News />
+                <BlogSection />
                 <Access />
             </main>
             <Footer />
