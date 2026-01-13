@@ -2,6 +2,7 @@ import React from "react";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { Header } from "./components/Header";
 import { Hero } from "./components/Hero";
+import { ServiceIcons } from "./components/ServiceIcons";
 import { About } from "./components/About";
 import { Message } from "./components/Message";
 import { SupportSection } from "./components/SupportSection";
@@ -16,6 +17,7 @@ function Home() {
             <Header />
             <main>
                 <Hero />
+                <ServiceIcons />
                 <News />
                 <About />
                 <SupportSection />
