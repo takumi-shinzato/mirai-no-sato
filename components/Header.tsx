@@ -1,9 +1,10 @@
-import React from "react";
-import { Menu, X } from "lucide-react";
+import React, { useState } from "react";
+import { Menu, X, ChevronDown } from "lucide-react";
 import { useLocation, useNavigate } from "react-router-dom";
 
 export const Header = () => {
-    const [isOpen, setIsOpen] = React.useState(false);
+    const [isOpen, setIsOpen] = useState(false);
+    const [isDropdownOpen, setIsDropdownOpen] = useState(false);
     const location = useLocation();
     const navigate = useNavigate();
     const isNewsDetailPage = location.pathname.startsWith("/news/");
@@ -70,13 +71,10 @@ export const Header = () => {
         }
     };
 
-    const navItems: Array<{ label: string; href: string; isExternal?: boolean }> = [
-        { label: "お知らせ", href: "#news" },
-        { label: "私たちについて", href: "#about" },
-        { label: "支援・体制", href: "#support" },
-        { label: "代表挨拶", href: "#message" },
-        { label: "アクセス", href: "#access" },
-        { label: "採用情報", href: "/recruit", isExternal: true },
+    const offices = [
+        { label: "未来の郷 赤羽台", href: "#" },
+        { label: "未来の郷 東十条", href: "#" },
+        { label: "未来の郷 下目黒", href: "#" },
     ];
 
     return (
@@ -105,16 +103,68 @@ export const Header = () => {
 
                     {/* Desktop Nav */}
                     <nav className="hidden md:flex space-x-8 items-center">
-                        {navItems.map((item) => (
-                            <a
-                                key={item.label}
-                                href={item.href}
-                                onClick={(e) => handleNavClick(e, item.href, item.isExternal)}
-                                className="text-sm font-medium text-gray-600 hover:text-primary transition-colors cursor-pointer"
-                            >
-                                {item.label}
-                            </a>
-                        ))}
+                        <a
+                            href="#about"
+                            onClick={(e) => handleNavClick(e, "#about")}
+                            className="text-sm font-medium text-gray-600 hover:text-primary transition-colors cursor-pointer"
+                        >
+                            私たちについて
+                        </a>
+
+                        <div 
+                            className="relative group h-20 flex items-center"
+                            onMouseEnter={() => setIsDropdownOpen(true)}
+                            onMouseLeave={() => setIsDropdownOpen(false)}
+                        >
+                            <button className="flex items-center gap-1 text-sm font-medium text-gray-600 hover:text-primary transition-colors cursor-pointer focus:outline-none">
+                                事業所一覧
+                                <ChevronDown size={14} />
+                            </button>
+                            {isDropdownOpen && (
+                                <div className="absolute top-full left-0 w-48 bg-white shadow-lg rounded-md py-2 border border-gray-100">
+                                    {offices.map((office) => (
+                                        <a
+                                            key={office.label}
+                                            href={office.href}
+                                            className="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50 hover:text-primary whitespace-nowrap"
+                                        >
+                                            {office.label}
+                                        </a>
+                                    ))}
+                                </div>
+                            )}
+                        </div>
+
+                        <a
+                            href="#news"
+                            onClick={(e) => handleNavClick(e, "#news")}
+                            className="text-sm font-medium text-gray-600 hover:text-primary transition-colors cursor-pointer"
+                        >
+                            お知らせ
+                        </a>
+
+                        <a
+                            href="#blog"
+                            onClick={(e) => handleNavClick(e, "#blog")}
+                            className="text-sm font-medium text-gray-600 hover:text-primary transition-colors cursor-pointer"
+                        >
+                            ブログ
+                        </a>
+
+                        <a
+                            href="#contact"
+                            onClick={(e) => handleNavClick(e, "#contact")}
+                            className="text-sm font-medium text-gray-600 hover:text-primary transition-colors cursor-pointer"
+                        >
+                            お問合せ
+                        </a>
+
+                        <button
+                            onClick={() => navigate("/recruit")}
+                            className="text-sm font-medium text-[#ea9393] border border-[#ea9393] px-6 py-2 rounded-md hover:bg-[#ea9393] hover:text-white transition-all duration-300"
+                        >
+                            採用情報
+                        </button>
                     </nav>
 
                     {/* Mobile menu button */}
@@ -131,18 +181,64 @@ export const Header = () => {
 
             {/* Mobile Menu */}
             {isOpen && (
-                <div className="md:hidden bg-white border-t border-gray-100 absolute w-full">
-                    <div className="px-2 pt-2 pb-3 space-y-1 sm:px-3">
-                        {navItems.map((item) => (
-                            <a
-                                key={item.label}
-                                href={item.href}
-                                onClick={(e) => handleNavClick(e, item.href, item.isExternal)}
-                                className="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-primary hover:bg-gray-50 cursor-pointer"
-                            >
-                                {item.label}
-                            </a>
-                        ))}
+                <div className="md:hidden bg-white border-t border-gray-100 absolute w-full h-screen overflow-y-auto pb-20">
+                    <div className="px-4 pt-4 pb-3 space-y-4">
+                        <a
+                            href="#about"
+                            onClick={(e) => handleNavClick(e, "#about")}
+                            className="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-primary hover:bg-gray-50"
+                        >
+                            私たちについて
+                        </a>
+                        
+                        <div className="px-3 py-2">
+                            <div className="text-base font-medium text-gray-700 mb-2">事業所一覧</div>
+                            <div className="pl-4 space-y-2 border-l-2 border-gray-100">
+                                {offices.map((office) => (
+                                    <a
+                                        key={office.label}
+                                        href={office.href}
+                                        className="block text-sm text-gray-600 hover:text-primary py-1"
+                                    >
+                                        {office.label}
+                                    </a>
+                                ))}
+                            </div>
+                        </div>
+
+                        <a
+                            href="#news"
+                            onClick={(e) => handleNavClick(e, "#news")}
+                            className="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-primary hover:bg-gray-50"
+                        >
+                            お知らせ
+                        </a>
+
+                        <a
+                            href="#blog"
+                            onClick={(e) => handleNavClick(e, "#blog")}
+                            className="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-primary hover:bg-gray-50"
+                        >
+                            ブログ
+                        </a>
+
+                        <a
+                            href="#contact"
+                            onClick={(e) => handleNavClick(e, "#contact")}
+                            className="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-primary hover:bg-gray-50"
+                        >
+                            お問合せ
+                        </a>
+
+                        <button
+                            onClick={() => {
+                                navigate("/recruit");
+                                setIsOpen(false);
+                            }}
+                            className="w-full text-center text-base font-medium text-[#ea9393] border border-[#ea9393] px-6 py-3 rounded-md hover:bg-[#ea9393] hover:text-white transition-all duration-300 mt-4"
+                        >
+                            採用情報
+                        </button>
                     </div>
                 </div>
             )}

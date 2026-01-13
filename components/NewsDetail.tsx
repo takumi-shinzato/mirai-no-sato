@@ -57,9 +57,9 @@ export const NewsDetail = () => {
 
     if (loading) {
         return (
-            <div className="min-h-screen bg-white font-sans text-gray-900 flex flex-col">
+            <div className="min-h-screen bg-white font-sans text-gray-900">
                 <Header />
-                <main className="flex-1 py-20 px-4">
+                <main className="py-20 px-4">
                     <div className="max-w-3xl mx-auto text-center">
                         <div className="text-gray-500">読み込み中...</div>
                     </div>
@@ -71,9 +71,9 @@ export const NewsDetail = () => {
 
     if (error || !newsItem) {
         return (
-            <div className="min-h-screen bg-white font-sans text-gray-900 flex flex-col">
+            <div className="min-h-screen bg-white font-sans text-gray-900">
                 <Header />
-                <main className="flex-1 py-20 px-4">
+                <main className="py-20 px-4">
                     <div className="max-w-3xl mx-auto text-center">
                         <h1 className="text-2xl font-serif text-gray-800 mb-4">
                             {error || "お知らせが見つかりません"}
@@ -109,9 +109,9 @@ export const NewsDetail = () => {
     };
 
     return (
-        <div className="min-h-screen bg-white font-sans text-gray-900 overflow-x-hidden selection:bg-accent selection:text-white flex flex-col">
+        <div className="min-h-screen bg-white font-sans text-gray-900 overflow-x-hidden selection:bg-accent selection:text-white">
             <Header />
-            <main className="flex-1">
+            <main>
                 <section className="bg-[#fcfcfb] py-20 px-4">
                     <div className="max-w-3xl mx-auto">
                         <button

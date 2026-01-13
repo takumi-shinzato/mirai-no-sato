@@ -9,8 +9,6 @@ import { News } from "./components/News";
 import { Access } from "./components/Access";
 import { Footer } from "./components/Footer";
 import { NewsDetail } from "./components/NewsDetail";
-import { Recruit } from "./components/Recruit";
-import { RecruitDetail } from "./components/RecruitDetail";
 
 function Home() {
     return (
@@ -23,7 +21,6 @@ function Home() {
                 <SupportSection />
                 <Message />
                 <Access />
-                <Recruit />
             </main>
             <Footer />
         </div>
@@ -36,7 +33,6 @@ function App() {
             <Routes>
                 <Route path="/" element={<Home />} />
                 <Route path="/news/:id" element={<NewsDetail />} />
-                <Route path="/recruit" element={<RecruitDetail />} />
             </Routes>
         </BrowserRouter>
     );
